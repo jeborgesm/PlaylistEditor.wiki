@@ -1,6 +1,5 @@
-Welcome to the PlaylistEditor wiki!
+**PlaylistEditor TODO List:**
 
-TODO:
 * XML Search & Update
 * Scrape Rating, Manufacturer
 * Game History Scrape
